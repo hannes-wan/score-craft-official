@@ -1,17 +1,17 @@
 # Score Craft
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/score-craft/download/)
-[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/score-craft/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/score-craft/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/score-craft/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/score-craft/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/score-craft/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/score-craft/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/score-craft/)
 
-> Scan printed sheet music offline, proofread flagged beats against cropped source pages, and hear every edit live.
+> Scan sheet music offline, proofread every flagged bar, and export clean scores.
 
-Free Community Edition offline sheet music scanner software, pinpoint proofreading workbench, and notation editor for PDFs, photos, and MusicXML.
+Free Community Edition offline sheet music scanner software (OMR) — scan PDFs or photos, proofread flagged bars against cropped source pages, export MusicXML and MIDI.
 
 Read multi-page PDF scores, PNG or JPG scans, and existing MusicXML files locally on Windows, macOS, and Linux. Audition engraved notation with a sampled grand piano, verify flagged bars against cropped source excerpts, edit pitches or rhythms directly, and export MusicXML, MIDI, or WAV.
 
 **Score Craft Community Edition is free to download and use.** Full offline PDF and image scanning, grand-staff engraving, Salamander Grand piano auditioning, Studio Proofreading Dock, and complete notation editing free forever.
 
-[Download Community Edition](https://hannes-software.com/score-craft/download/) · [Product guide](https://hannes-software.com/score-craft/) · [Help](https://hannes-software.com/score-craft/help/) · [Report a bug](https://github.com/hannes-wan/score-craft-official/issues/new?template=bug_report.yml)
+[Download Community Edition](https://hannes-software.com/score-craft/download/) · [Watch demo](https://hannes-software.com/watch/score-craft/) · [Product guide](https://hannes-software.com/score-craft/) · [Help](https://hannes-software.com/score-craft/help/) · [Report a bug](https://github.com/hannes-wan/score-craft-official/issues/new?template=bug_report.yml)
 
 ## Download Score Craft 0.1.3
 
@@ -28,6 +28,7 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why Score Craft exists

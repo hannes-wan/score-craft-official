@@ -20,6 +20,7 @@ Read multi-page PDF scores, PNG or JPG scans, and existing MusicXML files locall
 | Linux x64 (APPIMAGE) | [score-craft-0.1.3-linux-x64.AppImage](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.3/score-craft-0.1.3-linux-x64.AppImage) | Portable Linux desktop package |
 | Linux x64 (DEB) | [score-craft-0.1.3-linux-x64.deb](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.3/score-craft-0.1.3-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
 | Linux x64 (RPM) | [score-craft-0.1.3-linux-x64.rpm](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.3/score-craft-0.1.3-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| macOS universal | [score-craft-0.1.3-macos-universal.dmg](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.3/score-craft-0.1.3-macos-universal.dmg) | macOS disk image |
 | Windows x64 | [score-craft-0.1.3-windows-x64-setup.exe](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.3/score-craft-0.1.3-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/score-craft/download/).

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>One note across a barline</title>
+<style>
+  body { font: 1.1rem/1.5 system-ui, sans-serif; max-width: 40rem; padding: 1rem; margin: auto; color: #182236; background: #fff; }
+  audio { width: min(100%, 23rem); }
+  h1, h2 { line-height: 1.2; }
+  h2 { font-size: 1.2rem; }
+  summary { cursor: pointer; }
+  @media print { audio, summary { display: none; } }
+</style>
+<main>
+<h1>One note across a barline</h1>
+<p>Can you hear when a pianist lifts a finger and presses the same key again? Try this three-minute activity with a partner or on your own.</p>
+<p>Our piano arrangement of Pachelbel’s <i>Canon in D</i> has a D a ninth above middle C (D5). In bar 5 it starts on beat 3 and lasts two beats. Another D is written on the first beat of bar 6. A curved line called a <em>tie</em> joins them.</p>
+<h2>Listen</h2>
+<p>Each clip isolates those three beats at 72 beats per minute. Tap quietly and count “three, four, one”. Which clip has a fresh start on “one”? Can you copy each version with your voice or on a key?</p>
+<p id="a">Clip A</p><audio controls preload="metadata" aria-labelledby="a" id="clip-a"></audio>
+<p id="b">Clip B</p><audio controls preload="metadata" aria-labelledby="b" id="clip-b"></audio>
+<h2>Try it without sound</h2>
+<p>Tap three steady pulses with one hand. With the other hand, press the table on “three”. In A, keep pressing through “one”. In B, release just before “one” and press again on “one”. Count how many times that hand touches down in each version.</p>
+<details><summary>Check your answer</summary><p>A has one attack lasting three beats. B has two attacks, lasting two beats and one beat. Clip A follows the tie in the score. A barline changes the count while a tied note keeps sounding.</p></details>
+<p><small>Hannes Software · 1 December 2026. For beginning music readers, families and teachers. The eight-bar piano arrangement after Johann Pachelbel, this activity and its synthesised examples are dedicated to the public domain under CC0 1.0. You may copy, adapt, print and share them. The activity works offline. It uses your device’s audio output and a text-and-movement alternative.</small></p>
+</main>
+<script>
+  // Generate two unaccompanied examples locally so the handout can travel as one file.
+  const sampleRate = 12000;
+  const beatSeconds = 60 / 72;
+  const frequency = 440 * 2 ** ((74 - 69) / 12);
+  function toneClip(beatLengths) {
+    const frameCount = Math.round(beatLengths.reduce((a, b) => a + b, 0) * beatSeconds * sampleRate);
+    const buffer = new ArrayBuffer(44 + frameCount * 2);
+    const view = new DataView(buffer);
+    function label(offset, word) {
+      for (let i = 0; i < word.length; i++) view.setUint8(offset + i, word.charCodeAt(i));
+    }
+    label(0, 'RIFF');
+    view.setUint32(4, buffer.byteLength - 8, true);
+    label(8, 'WAVE'); label(12, 'fmt ');
+    view.setUint32(16, 16, true); view.setUint16(20, 1, true); view.setUint16(22, 1, true);
+    view.setUint32(24, sampleRate, true); view.setUint32(28, sampleRate * 2, true);
+    view.setUint16(32, 2, true); view.setUint16(34, 16, true);
+    label(36, 'data'); view.setUint32(40, frameCount * 2, true);
+    let start = 0;
+    for (const beats of beatLengths) {
+      const frames = Math.round(beats * beatSeconds * sampleRate);
+      for (let i = 0; i < frames; i++) {
+        const time = i / sampleRate;
+        const phase = 2 * Math.PI * frequency * time;
+        const edge = Math.min(1, i / (sampleRate * .012), (frames - 1 - i) / (sampleRate * .035));
+        const envelope = edge * (.5 + .5 * Math.exp(-3 * time));
+        const tone = Math.sin(phase) + .28 * Math.sin(phase * 2);
+        view.setInt16(44 + (start + i) * 2, Math.round(13000 * tone * envelope), true);
+      }
+      start += frames;
+    }
+    return URL.createObjectURL(new Blob([buffer], {type: 'audio/wav'}));
+  }
+  document.getElementById('clip-a').src = toneClip([3]);
+  document.getElementById('clip-b').src = toneClip([2, 1]);
+</script>
+</html>

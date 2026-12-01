@@ -16,3 +16,7 @@ Two things to check visually and in the XML:
 - The input carries the CC0 dedication in its rights field. The export omits that field and adds an explicit playback dynamics value to each note. Keep the input and its rights information with derived scores.
 
 To reproduce the packaged example on Linux, run the 0.1.3 AppImage with `--acceptance-smoke --output-dir` and an existing empty directory. It writes `score.musicxml`, `score.mid` and a count report. For working with your own scores in the desktop editor, see the [MusicXML and MIDI export guide](https://hannes-software.com/score-craft/help/export-musicxml-midi-and-audio/). Editing and playback are available in Community Edition. Exporting your edits from the desktop editor requires a licensed edition.
+
+## Hear the tie across bars 5 and 6
+
+[Download the three-minute listening activity](barline-listening.zip), extract it and open `barline-listening.html` in your browser. Compare the D5 held across the barline with the same pitch struck again on the first beat of bar 6. Both clips isolate the same three beats at the score’s 72 BPM. The download includes a silent tapping exercise and an answer for learners to check. It works offline and can be copied, adapted or printed under CC0 1.0. The [HTML source](barline-listening.html) is also available.

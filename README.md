@@ -215,13 +215,13 @@ Once every flagged measure plays cleanly across barlines, choose the exact outpu
 
 <div id="downloads"></div>
 
-## Download Score Craft 0.1.8
+## Download Score Craft 0.1.10
 
 Score Craft Community Edition is free to download and use.
 
-- **Linux x64 (AppImage)** [score-craft-0.1.8-linux-x64.AppImage](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.8/score-craft-0.1.8-linux-x64.AppImage) · 55.1 MiB
-- **macOS universal** [score-craft-0.1.8-macos-universal.dmg](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.8/score-craft-0.1.8-macos-universal.dmg) · 62.4 MiB
-- **Windows x64** [score-craft-0.1.8-windows-x64-setup.exe](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.8/score-craft-0.1.8-windows-x64-setup.exe) · 49.1 MiB
+- **Linux x64 (AppImage)** [score-craft-0.1.10-linux-x64.AppImage](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.10/score-craft-0.1.10-linux-x64.AppImage) · 54.8 MiB
+- **macOS universal** [score-craft-0.1.10-macos-universal.dmg](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.10/score-craft-0.1.10-macos-universal.dmg) · 61.8 MiB
+- **Windows x64** [score-craft-0.1.10-windows-x64-setup.exe](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.10/score-craft-0.1.10-windows-x64-setup.exe) · 48.8 MiB
 
 [SHA-256 checksums](SHA256SUMS) · [Installation help](https://hannes-software.com/score-craft/download/)
 

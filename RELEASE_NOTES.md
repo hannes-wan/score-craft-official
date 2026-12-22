@@ -1,8 +1,8 @@
 **Score Craft Community Edition is free to download and use.**
 
-Major real-world camera photo sheet music OMR accuracy and sharpness-gate upgrade plus mobile account transport failover for Score Craft offline proofreading and MusicXML/MIDI playback.
+Score Craft 0.1.11: Sharper OMR photo recognition, channel-safe status copy & unified licensing.
 
-- Replaced Laplacian blur checks with directional edge-steepness metrics, bezel-safe interior tone curves, wider paper-quad hull acceptance, thin-staff framing thresholds, desktop camera JPEG auto-rectification, and multi-scale Copista OMR fallback for cleaner measure pitch, rhythm, and tie recognition before offline proofreading and MusicXML, MIDI, or WAV playback export.
-- Upgraded license-client-core with HTTP/2 pooling, Android system-proxy support, and four-stage IPv4/origin failover.
+- Improved camera-photo sheet music normalization, OMR rhythm and pitch geometry decoding, and clean channel-safe status-bar copy across all 10 languages.
+- Unified desktop and mobile account licensing runtime through platform-core while preserving reliable offline MusicXML, MIDI, and playback workflows.
 
 For features and platform downloads, see the official [Score Craft product page](https://hannes-software.com/score-craft/).

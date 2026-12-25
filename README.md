@@ -13,13 +13,13 @@ Turn a single-page PDF or a photo into piano playback. Slow down a passage and c
 
 [Download Community Edition](https://hannes-software.com/score-craft/download/) · [Watch demo](https://hannes-software.com/watch/score-craft/) · [Product guide](https://hannes-software.com/score-craft/) · [Help](https://hannes-software.com/score-craft/help/) · [Report a bug](https://github.com/hannes-wan/score-craft-official/issues/new?template=bug_report.yml)
 
-## Download Score Craft 0.1.12
+## Download Score Craft 0.1.13
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [score-craft-0.1.12-linux-x64.AppImage](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.12/score-craft-0.1.12-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [score-craft-0.1.12-macos-universal.dmg](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.12/score-craft-0.1.12-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [score-craft-0.1.12-windows-x64-setup.exe](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.12/score-craft-0.1.12-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [score-craft-0.1.13-linux-x64.AppImage](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.13/score-craft-0.1.13-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [score-craft-0.1.13-macos-universal.dmg](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.13/score-craft-0.1.13-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [score-craft-0.1.13-windows-x64-setup.exe](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.13/score-craft-0.1.13-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/score-craft/download/).
 
@@ -83,19 +83,19 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### Find passages to check
 
-![Find passages to check — Score Craft](https://images.hannes-software.com/assets/score-craft/screenshots/score-proofread-01-1e36884693.webp)
+![Find passages to check — Score Craft](https://images.hannes-software.com/assets/score-craft/screenshots/score-proofread-01-0de5deaffa.webp)
 
 Jump to a pitch or rhythm flag, listen to the bar and mark it resolved.
 
 ### Edit a note on the staff
 
-![Edit a note on the staff — Score Craft](https://images.hannes-software.com/assets/score-craft/screenshots/score-edit-dock-01-31d0e0afb1.webp)
+![Edit a note on the staff — Score Craft](https://images.hannes-software.com/assets/score-craft/screenshots/score-edit-dock-01-20d1f41661.webp)
 
 Select C♯5 and use the left palette to change its duration, accidental or octave.
 
 ### Compare the scan with the score
 
-![Compare the scan with the score — Score Craft](https://images.hannes-software.com/assets/score-craft/screenshots/score-source-pages-01-7c49244bf0.webp)
+![Compare the scan with the score — Score Craft](https://images.hannes-software.com/assets/score-craft/screenshots/score-source-pages-01-3eb58d5939.webp)
 
 Zoom in on the original image beside the recognized notation to check a passage.
 
@@ -140,6 +140,13 @@ Open the sample PDF. The printed tempo is 96 BPM, so set playback to 96 and list
 <summary><strong>Which Score Craft installer should I download?</strong></summary>
 
 Choose the Windows x64 installer (.exe), the universal macOS disk image (.dmg) for Apple silicon and Intel, or the Linux x64 AppImage. The download page lists a SHA-256 checksum for each file.
+
+</details>
+
+<details>
+<summary><strong>Can I scan sheet music from a phone photo?</strong></summary>
+
+Yes. Photograph the page from directly above with all four corners in view. If the staff lines bend near the spine, flatten the page and take another photo. Transfer the JPG or PNG to your computer and scan it in Score Craft. Compare the first note in each hand with the photo, then play the page on piano. One page is free.
 
 </details>
 

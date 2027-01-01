@@ -7,19 +7,19 @@
 
 Offline sheet music scanner and PDF to MusicXML converter for Windows, macOS, and Linux. Scan a page, verify flagged bars, and play piano free in Community Edition.
 
-Turn a single-page PDF or a photo into piano playback. Slow down a passage and compare each note with the printed score.
+Scan a single-page PDF offline for free. Hear the notes on piano and check tricky bars against the page. Professional and Team unlock note editing and MusicXML export.
 
 **Score Craft Community Edition is free to download and use.** Open a single-page PDF, PNG or JPG on your computer. Check flagged measures against the original, play the notes on piano and slow down any passage without going online.
 
 [Download Community Edition](https://hannes-software.com/score-craft/download/) · [Watch demo](https://hannes-software.com/watch/score-craft/) · [Product guide](https://hannes-software.com/score-craft/) · [Help](https://hannes-software.com/score-craft/help/) · [Report a bug](https://github.com/hannes-wan/score-craft-official/issues/new?template=bug_report.yml)
 
-## Download Score Craft 0.1.13
+## Download Score Craft 0.1.14
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [score-craft-0.1.13-linux-x64.AppImage](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.13/score-craft-0.1.13-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [score-craft-0.1.13-macos-universal.dmg](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.13/score-craft-0.1.13-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [score-craft-0.1.13-windows-x64-setup.exe](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.13/score-craft-0.1.13-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [score-craft-0.1.14-linux-x64.AppImage](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.14/score-craft-0.1.14-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [score-craft-0.1.14-macos-universal.dmg](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.14/score-craft-0.1.14-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [score-craft-0.1.14-windows-x64-setup.exe](https://github.com/hannes-wan/score-craft-official/releases/download/v0.1.14/score-craft-0.1.14-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/score-craft/download/).
 
@@ -42,7 +42,7 @@ Scan a printed page, listen to the notes and check the measures marked for revie
 
 ### Scan PDFs and images locally
 
-Open PDF, PNG or JPG sheet music, or read MusicXML and MXL files directly. Use a single-page PDF or one image in Community. Professional and Team let you open a complete book or append more pages.
+Open a PDF, PNG, JPG, MusicXML (.musicxml, .xml) or MXL file. Community scans a single-page PDF or one image. Professional and Team can append pages and import up to 40 pages per PDF, fewer for large page images.
 
 ### Start on any bar
 
@@ -74,7 +74,7 @@ Professional and Team let you fix pitches, durations and ties. Export MusicXML f
 ## Community Edition is genuinely useful
 
 - Scan one page offline
-- Play it on piano and change the tempo
+- Play back on piano and adjust the playback speed on desktop
 - Check flagged bars against the original
 
 Optional licensed workflows are available for people who need the expanded feature set. Licensing details belong on the website; the Community Edition remains the free way to evaluate and use the core product.
@@ -95,7 +95,7 @@ Select C♯5 and use the left palette to change its duration, accidental or octa
 
 ### Compare the scan with the score
 
-![Compare the scan with the score — Score Craft](https://images.hannes-software.com/assets/score-craft/screenshots/score-source-pages-01-3eb58d5939.webp)
+![Compare the scan with the score — Score Craft](https://images.hannes-software.com/assets/score-craft/screenshots/score-source-pages-01-06b9637635.webp)
 
 Zoom in on the original image beside the recognized notation to check a passage.
 
@@ -147,6 +147,13 @@ Choose the Windows x64 installer (.exe), the universal macOS disk image (.dmg) f
 <summary><strong>Can I scan sheet music from a phone photo?</strong></summary>
 
 Yes. Photograph the page from directly above with all four corners in view. If the staff lines bend near the spine, flatten the page and take another photo. Transfer the JPG or PNG to your computer and scan it in Score Craft. Compare the first note in each hand with the photo, then play the page on piano. One page is free.
+
+</details>
+
+<details>
+<summary><strong>The opening sounds a beat off, but Review didn’t flag it. Did the scan miss the pickup?</strong></summary>
+
+In Original, find the first full bar. Count backwards through the pickup, including rests. Conduct along with slow playback. If your downbeat lands on the pickup, check the opening rests against the page.
 
 </details>
 
